@@ -108,16 +108,20 @@ html {
   scroll-margin-top: 88px;
 }
 
+.project-secondary {
+  padding-top: 20px;
+}
+
 .about-section{
-    padding-top:70px;
-    padding-bottom:70px;
+  padding-top:70px;
+  padding-bottom:70px;
 }
 
 .about-grid{
-    display:grid;
-    grid-template-columns:420px 1fr;
-    gap:70px;
-    align-items:center;
+  display:grid;
+  grid-template-columns:420px 1fr;
+  gap:70px;
+  align-items:center;
 }
 
 #projects{
@@ -165,21 +169,21 @@ html {
 }
 
 .brand{
-    display:flex;
-    flex-direction:column;
-    text-decoration:none;
+  display:flex;
+  flex-direction:column;
+  text-decoration:none;
 }
 
 .brand-name{
-    font-size:1.2rem;
-    font-weight:700;
-    color:#111;
+  font-size:1.2rem;
+  font-weight:700;
+  color:#111;
 }
 
 .brand-role{
-    font-size:.82rem;
-    color:#6b7280;
-    margin-top:2px;
+  font-size:.82rem;
+  color:#6b7280;
+  margin-top:2px;
 }
 
 .desktop-navigation {
@@ -255,10 +259,10 @@ html {
   font-weight: 650;
   line-height: 1.2;
   transition:
-    background-color 160ms ease,
-    border-color 160ms ease,
-    color 160ms ease,
-    transform 160ms ease;
+  background-color 160ms ease,
+  border-color 160ms ease,
+  color 160ms ease,
+  transform 160ms ease;
 }
 
 .button:hover {
@@ -307,21 +311,21 @@ html {
 }
 
 .hero-grid-single{
-    display:grid;
-    grid-template-columns:1fr;
-    justify-items:start;
+  display:grid;
+  grid-template-columns:1fr;
+  justify-items:start;
 }
 
 .hero-content{
-    width:100%;
-    max-width:none;
+  width:100%;
+  max-width:none;
 }
 
 .hero-objective{
-    margin-top:8px;
-    margin-bottom:36px;
-    max-width:950px;
-    line-height:1.7;
+  margin-top:8px;
+  margin-bottom:36px;
+  max-width:950px;
+  line-height:1.7;
 }
 
 .eyebrow {
@@ -352,88 +356,64 @@ html {
 /* === HERO TECH STACK === */
 
 .hero-tech-stack{
-
-    display:grid;
-    grid-template-columns:repeat(4, minmax(180px,1fr));
-    gap:22px;
-    margin-top:42px;
-    max-width:1000px;
+  display:grid;
+  grid-template-columns:repeat(4, minmax(180px,1fr));
+  gap:22px;
+  margin-top:42px;
+  max-width:1000px;
 }
 
 .tech-pill{
-
-    display:flex;
-
-    align-items:center;
-
-    gap:16px;
-
-    padding:20px 24px;
-
-    border:1px solid #e6e6e6;
-
-    border-radius:16px;
-
-    background:#fff;
-
-    transition:.25s ease;
-
-    min-height:88px;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  padding:20px 24px;
+  border:1px solid #e6e6e6;
+  border-radius:16px;
+  background:#fff;
+  transition:.25s ease;
+  min-height:88px;
 }
 
 .about-photo{
-
-    display:flex;
-    justify-content:center;
-    align-items:center;
-
+  display:flex;
+  justify-content:center;
+  align-items:center;
 }
 
 .about-photo img{
-
-    width:360px;
-
-    height:auto;
-
-    display:block;
-
-    box-shadow:0 20px 50px rgba(0,0,0,.12);
-
+  width:360px;
+  height:auto;
+  display:block;
+  box-shadow:0 20px 50px rgba(0,0,0,.12);
 }
 .about-actions{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:16px;
-    margin-top:36px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+  margin-top:36px;
 }
 
 .about-actions .button{
-    width:100%;
+  width:100%;
 }
 
 .tech-pill:hover{
-
-    transform:translateY(-3px);
-    box-shadow:0 10px 25px rgba(0,0,0,.08);
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
 
 }
 
 .tech-pill img{
-
-    width:36px;
-
-    height:36px;
-
-    object-fit:contain;
-
-    flex-shrink:0;
+  width:36px;
+  height:36px;
+  object-fit:contain;
+  flex-shrink:0;
 }
 
 .tech-pill span{
-
-    font-size:1.18rem;
-
-    font-weight:650;
+  font-size:1.18rem;
+  font-weight:650;
 }
 
 .social-links {
@@ -752,27 +732,16 @@ html {
 }
 
 .about-quote{
-
-    max-width:900px;
-
-    margin:50px auto 45px;
-
-    padding:0;
-
-    border:0;
-
-    text-align:center;
-
-    font-size:1.4rem;
-
-    font-style:italic;
-
-    font-weight:600;
-
-    line-height:1.9;
-
-    color:var(--color-text);
-
+  max-width:900px;
+  margin:50px auto 45px;
+  padding:0;
+  border:0;
+  text-align:center;
+  font-size:1.4rem;
+  font-style:italic;
+  font-weight:600;
+  line-height:1.9;
+  color:var(--color-text);
 }
 
 .contact-section {

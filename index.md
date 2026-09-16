@@ -171,7 +171,76 @@ y <strong>Excel</strong>.
 
 </section>
 
+<section class="section section-bordered project-secondary" aria-labelledby="customer-behavior-title">
 
+  <div class="portfolio-container">
+
+  <div class="section-heading">
+
+  <h2 id="customer-behavior-title">Customer Behavior Analytics</h2>
+
+  <p>
+    Proyecto completo de análisis del comportamiento de clientes desarrollado con
+    Python y Power BI. Incluye análisis exploratorio, métricas de usuarios,
+    sesiones, transacciones, revenue, churn y retención, junto con un dashboard
+    interactivo.
+  </p>
+
+  </div>
+
+  <figure class="project-dashboard">
+
+  <img
+        src="{{ '/assets/images/screenshot_overview.png' | relative_url }}"
+        alt="Dashboard Power BI del proyecto Customer Behavior Analytics">
+
+  </figure>
+
+  <div class="project-technologies">
+
+  <p class="project-tech-title">
+    Tecnologías utilizadas
+  </p>
+
+  <div class="project-tech-list">
+
+  <span>
+    <img src="{{ '/assets/images/python.svg' | relative_url }}" alt="">
+      Python
+  </span>
+
+   <span>
+    <img src="{{ '/assets/images/pandas.svg' | relative_url }}" alt="">
+      Pandas
+  </span>
+
+  <span>
+    <img src="{{ '/assets/images/power_bi.svg' | relative_url }}" alt="">
+      Power BI
+  </span>
+
+  <span>
+    DAX
+  </span>
+
+  </div>
+
+</div>
+
+  <div class="project-actions">
+
+  <a class="button button-primary"
+    href="https://github.com/alejandromtdata/customer_behavior_analytics"
+    target="_blank"
+    rel="noopener noreferrer">
+      Ver proyecto
+  </a>
+
+  </div>
+
+  </div>
+
+</section>
 
 <section id="about" class="section section-muted about-section">
 
